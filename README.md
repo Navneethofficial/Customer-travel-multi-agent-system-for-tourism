@@ -1,4 +1,4 @@
-# 🌍 Travel Support Agent — End-to-End Multi-Agent AI System
+# 🌍 Customer Travel Support Agent — End-to-End Multi-Agent AI System
 
 > Build an intelligent travel and tourism customer support application with LangGraph, **Ateve Web Search**, NVIDIA NeMo Guardrails, Pinecone Memory and Human-in-the-Loop (HITL).
 
@@ -108,7 +108,7 @@ Get started with Ateve: **https://ateve.ai/**
 ## 📁 Project structure
 
 ```text
-Travel-Tourism-Customer-Support-Multi-Agent-System/
+Customer Travel-Tourism-Customer-Support-Multi-Agent-System/
 ├── app/
 │   ├── agents.py           # Specialized agents and approval node
 │   ├── config.py           # Environment and LLM configuration
