@@ -108,7 +108,7 @@ Get started with Ateve: **https://ateve.ai/**
 ## 📁 Project structure
 
 ```text
-Customer Travel-Tourism-Customer-Support-Multi-Agent-System/
+Customer-travel-multi-agent-system-for-tourism/
 ├── app/
 │   ├── agents.py           # Specialized agents and approval node
 │   ├── config.py           # Environment and LLM configuration
